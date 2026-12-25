@@ -65,7 +65,11 @@ export const SUPPORTED_LANGUAGES: Record<string, SupportedLanguage> = {
   },
   zh: {
     short: 'zh',
-    full: msg`Chinese`,
+    full: msg`Chinese (Simplified)`,
+  },
+  'zh-TW': {
+    short: 'zh-TW',
+    full: msg`Chinese (Traditional)`,
   },
 } satisfies Record<SupportedLanguageCodes, SupportedLanguage>;
 

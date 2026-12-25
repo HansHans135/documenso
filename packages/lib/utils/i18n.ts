@@ -21,7 +21,18 @@ export async function dynamicActivate(locale: string) {
 }
 
 const parseLanguageFromLocale = (locale: string): SupportedLanguageCodes | null => {
-  const [language, _country] = locale.split('-');
+  const [tag] = locale.trim().split(';');
+  const [language] = tag.split('-');
+
+  // A region specific catalogue (zh-TW, pt-BR) has to win over its base language, otherwise
+  // "zh-TW" would resolve to the Simplified Chinese catalogue listed before it.
+  const exactMatch = APP_I18N_OPTIONS.supportedLangs.find(
+    (lang): lang is SupportedLanguageCodes => lang.toLowerCase() === tag.toLowerCase(),
+  );
+
+  if (exactMatch) {
+    return exactMatch;
+  }
 
   const foundSupportedLanguage = APP_I18N_OPTIONS.supportedLangs.find(
     (lang): lang is SupportedLanguageCodes => lang === language,

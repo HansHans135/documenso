@@ -2,3 +2,8 @@
 files:
   - source: packages/lib/translations/en/web.po
     translation: packages/lib/translations/%two_letters_code%/%original_file_name%
+    languages_mapping:
+      two_letters_code:
+        # Region specific catalogues keep their full code as the directory name.
+        pt-BR: pt-BR
+        zh-TW: zh-TW
