@@ -503,7 +503,8 @@ export default function EmbedPlaygroundPage() {
               <option value="nl">Dutch (nl)</option>
               <option value="pl">Polish (pl)</option>
               <option value="pt-BR">Portuguese - Brazil (pt-BR)</option>
-              <option value="zh">Chinese (zh)</option>
+              <option value="zh">Chinese - Simplified (zh)</option>
+              <option value="zh-TW">Chinese - Traditional (zh-TW)</option>
             </select>
           </div>
 

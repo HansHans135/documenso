@@ -22,7 +22,8 @@ const LANGUAGE_LABELS: Record<string, string> = {
   'pt-BR': 'Portuguese (Brazil)',
   ja: 'Japanese',
   ko: 'Korean',
-  zh: 'Chinese',
+  zh: 'Chinese (Simplified)',
+  'zh-TW': 'Chinese (Traditional)',
 };
 
 const DEFAULT_COLORS = {
